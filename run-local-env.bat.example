@@ -1,0 +1,15 @@
+@echo off
+REM Copy to run-local-env.bat and fill in your values (run-local-env.bat is gitignored).
+
+set LMW_STORE_URL=http://licensemanager.local/
+set LMW_CONSUMER_KEY=ck_CHANGE_ME
+set LMW_CONSUMER_SECRET=cs_CHANGE_ME
+set LMW_LICENSE_KEY=YOUR-LICENSE-KEY
+set LMW_GENERATOR_ID=1
+set LMW_CUSTOMER_ID=4
+set LMW_APPLICATION_ID=1
+set LMW_ACTIVATION_TOKEN=
+set LMW_PUBLIC_KEY=lm_live_CHANGE_ME
+set LMW_PUBLIC_DOMAIN=licensemanager.local
+set LMW_RUN_MUTATIONS=1
+set LMW_HTTP_TIMEOUT_SECONDS=120
